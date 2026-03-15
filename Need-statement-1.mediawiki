@@ -1,1 +1,0 @@
-Need statement: A small-scale farmer needs an efficient method to separate and sort grains based on quality and size. Because manual sorting takes time and labor, the farmer wants a sensor-based automatic grain sorting machine that can sort grains quickly and accurately.
